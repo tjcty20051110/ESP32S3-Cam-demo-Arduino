@@ -1,0 +1,29 @@
+# Arduino / ESP32 编译产物
+*.ino.hex
+*.ino.bin
+*.ino.elf
+build/
+.cache/
+cmake-build-*/
+
+# 临时文件
+*.tmp
+*.bak
+*~
+*.swp
+.DS_Store
+
+# IDE 配置
+.vscode/
+.idea/
+*.iml
+.vs/
+
+# Python 训练产物
+_mnist_data/
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+desktop.ini
